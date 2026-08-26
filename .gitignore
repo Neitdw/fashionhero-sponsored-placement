@@ -17,8 +17,10 @@ pnpm-debug.log*
 .env
 .env.production
 
-# cloudflare
-.dev.vars
+# vercel
+.vercel/
+
+# local runtime cache (leftover from Cloudflare workerd dev)
 .wrangler/
 
 # macOS-specific files
